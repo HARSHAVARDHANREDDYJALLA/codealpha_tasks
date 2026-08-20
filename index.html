@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Image Gallery</h1>
+            <p>Explore beautiful moments through photography</p>
+        </div>
+    </header>
+
+
+    <!-- Category Navigation -->
+    <section class="categories">
+        <div class="container category-buttons">
+
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn" data-category="animals">
+                Animals
+            </button>
+
+            <button class="filter-btn" data-category="city">
+                Cities
+            </button>
+
+            <button class="filter-btn" data-category="architecture">
+                Architecture
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- Gallery -->
+    <main class="container">
+
+        <div class="gallery" id="gallery">
+
+            <!-- Image 1 -->
+            <div class="gallery-item" data-category="nature">
+                <img 
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+                    alt="Mountain landscape"
+                >
+
+                <div class="overlay">
+                    <h3>Mountain View</h3>
+                    <span>Nature</span>
+                </div>
+            </div>
+
+
+            <!-- Image 2 -->
+            <div class="gallery-item" data-category="animals">
+                <img 
+                    src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                    alt="Golden retriever dog"
+                >
+
+                <div class="overlay">
+                    <h3>Golden Retriever</h3>
+                    <span>Animals</span>
+                </div>
+            </div>
+
+
+            <!-- Image 3 -->
+            <div class="gallery-item" data-category="city">
+                <img 
+                    src="https://images.unsplash.com/photo-1514565131-fce0801e5785"
+                    alt="City skyline"
+                >
+
+                <div class="overlay">
+                    <h3>City Lights</h3>
+                    <span>City</span>
+                </div>
+            </div>
+
+
+            <!-- Image 4 -->
+            <div class="gallery-item" data-category="architecture">
+                <img 
+                    src="https://images.unsplash.com/photo-1487958449943-2429e8be8625"
+                    alt="Modern architecture"
+                >
+
+                <div class="overlay">
+                    <h3>Modern Building</h3>
+                    <span>Architecture</span>
+                </div>
+            </div>
+
+
+            <!-- Image 5 -->
+            <div class="gallery-item" data-category="nature">
+                <img 
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+                    alt="Forest trees"
+                >
+
+                <div class="overlay">
+                    <h3>Deep Forest</h3>
+                    <span>Nature</span>
+                </div>
+            </div>
+
+
+            <!-- Image 6 -->
+            <div class="gallery-item" data-category="animals">
+                <img 
+                    src="https://images.unsplash.com/photo-1546182990-dffeafbe841d"
+                    alt="Lion in nature"
+                >
+
+                <div class="overlay">
+                    <h3>Wild Lion</h3>
+                    <span>Animals</span>
+                </div>
+            </div>
+
+
+            <!-- Image 7 -->
+            <div class="gallery-item" data-category="city">
+                <img 
+                    src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df"
+                    alt="City buildings"
+                >
+
+                <div class="overlay">
+                    <h3>Urban Life</h3>
+                    <span>City</span>
+                </div>
+            </div>
+
+
+            <!-- Image 8 -->
+            <div class="gallery-item" data-category="architecture">
+                <img 
+                    src="https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+                    alt="Modern office interior"
+                >
+
+                <div class="overlay">
+                    <h3>Modern Interior</h3>
+                    <span>Architecture</span>
+                </div>
+            </div>
+
+
+            <!-- Image 9 -->
+            <div class="gallery-item" data-category="nature">
+                <img 
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+                    alt="Lake surrounded by mountains"
+                >
+
+                <div class="overlay">
+                    <h3>Mountain Lake</h3>
+                    <span>Nature</span>
+                </div>
+            </div>
+
+
+            <!-- Image 10 -->
+            <div class="gallery-item" data-category="animals">
+                <img 
+                    src="https://images.unsplash.com/photo-1552728089-57bdde30beb3"
+                    alt="Colorful bird"
+                >
+
+                <div class="overlay">
+                    <h3>Colorful Bird</h3>
+                    <span>Animals</span>
+                </div>
+            </div>
+
+
+            <!-- Image 11 -->
+            <div class="gallery-item" data-category="city">
+                <img 
+                    src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000"
+                    alt="City street"
+                >
+
+                <div class="overlay">
+                    <h3>City Street</h3>
+                    <span>City</span>
+                </div>
+            </div>
+
+
+            <!-- Image 12 -->
+            <div class="gallery-item" data-category="architecture">
+                <img 
+                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab"
+                    alt="Glass skyscraper"
+                >
+
+                <div class="overlay">
+                    <h3>Glass Tower</h3>
+                    <span>Architecture</span>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">
+            &times;
+        </button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImage" src="" alt="">
+
+            <div class="image-info">
+                <h2 id="lightboxTitle"></h2>
+                <p id="lightboxCategory"></p>
+                <span id="imageCounter"></span>
+            </div>
+
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Image Gallery. All rights reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
